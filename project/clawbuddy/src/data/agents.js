@@ -1,0 +1,51 @@
+import { subMinutes } from 'date-fns';
+
+const now = new Date();
+
+export const agents = [
+  {
+    id: 'alpha',
+    name: 'Agent Alpha',
+    emoji: '🤖',
+    type: 'Code Agent',
+    role: 'Lead Engineer',
+    subtitle: 'Full-stack development & architecture',
+    status: 'active',
+    currentActivity: 'Refactoring API endpoints',
+    lastSeen: subMinutes(now, 1),
+    tasksCompleted: 187,
+    accuracy: 98.2,
+    accentColor: '#10b981',
+    skills: ['Python', 'TypeScript', 'React', 'Node.js', 'PostgreSQL', 'Docker'],
+  },
+  {
+    id: 'dispatch',
+    name: 'Dispatch Bot',
+    emoji: '📋',
+    type: 'Coordinator',
+    role: 'Operations Director',
+    subtitle: 'Task routing & workflow orchestration',
+    status: 'idle',
+    currentActivity: 'Monitoring task queues',
+    lastSeen: subMinutes(now, 5),
+    tasksCompleted: 342,
+    accuracy: 99.1,
+    accentColor: '#f59e0b',
+    skills: ['Task Routing', 'Scheduling', 'Priority Mgmt', 'Escalation', 'Analytics'],
+  },
+  {
+    id: 'audit',
+    name: 'Audit Bot',
+    emoji: '🛡️',
+    type: 'Quality Agent',
+    role: 'Compliance Officer',
+    subtitle: 'Code review & security scanning',
+    status: 'active',
+    currentActivity: 'Scanning PR #128 for vulnerabilities',
+    lastSeen: subMinutes(now, 0),
+    tasksCompleted: 256,
+    accuracy: 99.7,
+    accentColor: '#06b6d4',
+    skills: ['Security Audit', 'Code Review', 'OWASP', 'SAST', 'Compliance', 'Reporting'],
+  },
+];
